@@ -105,7 +105,7 @@ Add notifications
 Integrate REST API with Django REST Framework
 
 👨‍💻 Author
-Lakshmi Prasad (Lucky)
+goritavaishnavi
 💼 Full Stack Developer | Django Enthusiast
 
 📝 License
